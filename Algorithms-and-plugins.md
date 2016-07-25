@@ -7,6 +7,8 @@ To load press `(+)` round button in bottom right corner, then choose plugins to 
 
 **Note:** If you can't load plugin, just copy it to `C:\PathToProgram\Graph Builder 2\plugins` folder on Windows or `/Applications/Graph Builder 2.app/Contents/MacOS/plugins` folder on Mac.
 
+**Caution:** Plugins remove after program reinstallation. 
+
 ## Remove
 To remove plugin click `⚙` gear button in menu panel, then press `(-)` button to remove plugin.
 
