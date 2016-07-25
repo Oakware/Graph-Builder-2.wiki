@@ -1,4 +1,3 @@
-# Graph Library
 You can use my graph library in your projects. Just add `GraphBuilder/Logic/AbstractGraph` directory to your project and then `#include "AbstractGraph/abstractgraph.h"`.
 
 ## Contents
