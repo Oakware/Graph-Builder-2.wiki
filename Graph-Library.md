@@ -1,5 +1,5 @@
-# Graph Libruary
-You can use my graph libruary in your projects. Just add `GraphBuilder/Logic/AbstractGraph` directory to your project and then `#include "AbstractGraph/abstractgraph.h"`.
+# Graph Library
+You can use my graph library in your projects. Just add `GraphBuilder/Logic/AbstractGraph` directory to your project and then `#include "AbstractGraph/abstractgraph.h"`.
 
 ## Contents
 
@@ -11,7 +11,7 @@ You can use my graph libruary in your projects. Just add `GraphBuilder/Logic/Abs
 
 <div id="classes"/>
 ## Classes
-Graph libruary have 2 main classes:
+Graph library have 2 main classes:
 
 * `AbstractGraph`   -- for editing and displaying graph
 * `GraphModel`      -- for saving graph
@@ -25,7 +25,7 @@ Graph libruary have 2 main classes:
 
 <div id="structures"/>
 ## Structures
-Graph libruary have 3 main structures, located in `graph_struct_decl.h` and `abstractgraph_header.h`:
+Graph library have 3 main structures, located in `graph_struct_decl.h` and `abstractgraph_header.h`:
 
 * `TvertexInfo` -- contains information about vertex parameters
 * `TribInfo`    -- contains information about merge parameters
