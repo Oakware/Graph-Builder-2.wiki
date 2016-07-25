@@ -121,7 +121,7 @@ bool addRib			(const ABrib r, const TribInfo &ri = TribInfo());
 bool updateRib		(const ABrib r, const TribInfo &ri);
 bool removeRib		(const ABrib r);
 
-void setOriented (bool io);
+void setOriented(bool io);
 void clear();
 ```
 
@@ -135,6 +135,13 @@ TvertexInfo getVertexInfo	(int v)				const;
 TribInfo	getRibInfo		(const ABrib &r)	const;
 ```
 
+Also, you can edit vertexes and ribs using `AG_CHANGE_VER_PARAM(AG, ver, param, val)` and `AG_CHANGE_RIB_PARAM(AG, rib, param, val)` macro. For example 
+
+```c++
+AbstractGraph *gr;
+AG_CHANGE_VER_PARAM((*gr), 2, color, "#00FF00")
+```
+
 Some useful functions:
 
 ```c++
@@ -145,7 +152,7 @@ ABrib		findRib			(int px, int py, int r = 0) 				const;
 bool		isRibExist		(const ABrib &r) 							const;
 ```
 
-When graph changes `AbstractGraph` emit this signals:
+When graph changes, `AbstractGraph` emit this signals:
 
 ```c++
 				// Vertex changes
