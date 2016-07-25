@@ -5,7 +5,7 @@ Press right mouse button on worksheet to open context menu. Choose `Oriented` to
 
 ## Vertex
 ### Add
-To add vertex click `Add vertex` in worksheet context menu or `doubleclick` on worksheet.
+To add vertex click `Add vertex` in worksheet context menu or `double-click` on worksheet.
 
 ### Move
 To move vertex `press and hold` on vertex, then move to another position.
@@ -18,7 +18,7 @@ To edit vertex select on one you want to change. Then click `Edit vertex` in ver
 
 ## Merge
 ### Add
-To add merge, firstly, choose first vertex, then click `Add rib` in vertex context menu or `doubleclick` on it. Then click on second vertex.
+To add merge, firstly, choose first vertex, then click `Add rib` in vertex context menu or `double-click` on it. Then click on second vertex.
 
 Also you can select or remove merge at the same way, just select `Select rib` or `Remove rib` in vertex context menu, then click on second vertex. It could be useful when you have oriented graph.
 
