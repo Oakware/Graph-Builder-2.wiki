@@ -3,7 +3,7 @@ To open plugins manager click `...` menu button in menu panel and choose `Plugin
 ## Load
 To load press `(+)` round button in bottom right corner, then choose plugins to load. You can choose multiple files.
 
-**Note:** When you load plugin, that curently loaded, it will reload after program restart.
+**Note:** When you load plugin, that currently loaded, it will reload after program restart.
 
 **Note:** If you can't load plugin, just copy it to `C:\PathToProgram\Graph Builder 2\plugins` folder on Windows or `/Applications/Graph Builder 2.app/Contents/MacOS/plugins` folder on Mac.
 
