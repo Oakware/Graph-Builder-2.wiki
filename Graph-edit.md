@@ -1,4 +1,3 @@
-# Graph edit
 ## Graph
 You can build **oriented** or **not oriented** graph. Also you can convert oriented to not oriented or not oriented to oriented.
 
