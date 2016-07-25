@@ -1,4 +1,3 @@
-# Algorithms and plugins
 To open plugins manager click `...` menu button in menu panel and choose `Plugins manager`.
 
 ## Load
