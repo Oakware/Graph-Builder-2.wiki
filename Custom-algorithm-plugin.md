@@ -17,13 +17,13 @@ struct plugParams{
 
 Function use:
 
-* Using `resetGraph(gr, "#9CCC65", "#000000");` you can set one color for all vretexes (#9CCC65) and merges (#000000).
+* Using `resetGraph(gr, "#9CCC65", "#000000");` you can set one color for all vertexes (#9CCC65) and merges (#000000).
 * Using `asleep()` macro you can make animation.
 * Convert `AbstractGraph` class to `GraphModel` using `GraphModel gm = gr->getGraphModel();`.
 * Convert `GraphModel` to `MatrixGS`, `VectorListGS` or `RibListGS`.
 * Use `AG_CHANGE_VER_PARAM(AG, ver, param, val)` and `AG_CHANGE_RIB_PARAM(AG, rib, param, val)` to change vertexes and ribs.
 * Use `result` variable to display result.
-* Use `return true` to diplay message with result or `return false` to end algorithm.
+* Use `return true` to display message with result or `return false` to end algorithm.
 
 See **examples** and **Graph Library documentation** to write your algorithm.
 
