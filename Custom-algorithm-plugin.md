@@ -1,4 +1,4 @@
-# Your own algorithm plugin
+# Custom algorithm plugin
 You need **Qt** to build your plugin.
 
 ## Instruction
