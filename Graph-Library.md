@@ -6,9 +6,8 @@ You can use my graph library in your projects. Just add `GraphBuilder/Logic/Abst
 2. [Structures](#structures)
 3. [GraphModel](#graphmodel)
 4. [AbstractGraph](#abstractgraph)
-5. [Graph I/O to QDataStream](#inout)
+5. [Graph I/O to QDataStream](#graph-io-to-qdatastream)
 
-<div id="classes"/>
 ## Classes
 Graph library have 2 main classes:
 
@@ -22,7 +21,6 @@ Graph library have 2 main classes:
 
 `GraphModel`    located in `graph_save_struct.h` file.
 
-<div id="structures"/>
 ## Structures
 Graph library have 3 main structures, located in `graph_struct_decl.h` and `abstractgraph_header.h`:
 
@@ -67,7 +65,6 @@ struct ABrib{
 };
 ```
 
-<div id="graphmodel"/>
 ## GraphModel
 This class use for saving graph. It contains all vertexes and merges.
 
@@ -104,7 +101,6 @@ RibListGS		toRibList();
 MatrixGS		toMatrix();
 ```
 
-<div id="abstractgraph"/>
 ## AbstractGraph
 This object class use to edit and display graph.
 
@@ -173,7 +169,6 @@ void aboutToChange	 ();	void changed		();
 
 First column emits before change and second column emits after change.
 
-<div id="inout"/>
 ## Graph I/O to QDataStream
 Include `#include "AbstractGraph/graphio.h"` and use this code:
 
