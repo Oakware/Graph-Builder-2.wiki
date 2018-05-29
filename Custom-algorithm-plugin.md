@@ -9,9 +9,9 @@ Class have algoParams variable. It contains:
 
 ```c++
 struct plugParams{
-	TvertexInfo vi;	// standard vertex params
-	TribInfo ri;	// standard merge params
-	int sleepTime;	// animation speed
+    TvertexInfo vi; // standard vertex params
+    TribInfo ri;    // standard merge params
+    int sleepTime;  // animation speed
 };
 ```
 
